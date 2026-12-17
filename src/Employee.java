@@ -45,7 +45,7 @@ public class Employee {
 
     @Override
     public String toString(){
-        return id + " " + firstName + " "В
+        return id + " " + firstName + " "
                 + lastName + " " + salary;
     }
 
